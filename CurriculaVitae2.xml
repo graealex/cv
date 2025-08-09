@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="#"?>
+<xsl:stylesheet id="stylesheet" version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+	<xsl:template match="/CurriculaVitae">
+		<html>
+			<head>
+				<meta charset="utf-8" />
+				<title>Curricula Vitae</title>
+				<link rel="stylesheet" href="html.css"/>
+			</head>
+			<body>
+			<h1>Test</h1>
+				<xsl:apply-templates select="*"/>
+			</body>
+		</html>
+	</xsl:template>
+
+	<CurriculaVitae Canonical="https://graef.cc/cv">
+		<PersonalInformation>
+			<Picture></Picture>
+			<FirstName>Alexander</FirstName>
+			<LastName>Gräf</LastName>
+			<DOB>1983-10-05</DOB>
+			<Address>
+				<Street>Von-Brentano-Str. 15</Street>
+				<ZIP>63073</ZIP>
+				<City>Offenbach a. M.</City>
+				<Country>DE</Country>
+			</Address>
+			<Gender>m</Gender>
+			<MaritalStatus>single</MaritalStatus>
+			<Phone>+49 69 </Phone>
+			<Mobile>+49 151 25222494</Mobile>
+			<Email>alex@graef.cc</Email>
+			<WWW>https://www.graef.cc/</WWW>
+			<Socials>
+				<Xing></Xing>
+				<LinkedIn></LinkedIn>
+				<StackOverflow></StackOverflow>
+			</Socials>
+		</PersonalInformation>
+		<Schools></Schools>
+		<Skills>
+			<Category>
+				<Name xml:lang="EN">Networking</Name>
+			</Category>
+			<Category>
+				<Name xml:lang="EN">Engineering</Name>
+				<Skill Level="3">
+					<Name>EDA (Altium)</Name>
+				</Skill>
+				<Skill Level="4">
+					<Name>Autodesk Inventor</Name>
+				</Skill>
+			</Category>
+			<Category>
+				<Name xml:lang="EN">Hardware &amp; EE</Name>
+			</Category>
+			<Category>
+				<Name xml:lang="EN">Programming languages</Name>
+				<Skill Level="5">
+					<Name>C#</Name>
+				</Skill>
+				<Skill Level="5">
+					<Name>SQL</Name>
+				</Skill>
+				<Skill Level="4">
+					<Name>C++</Name>
+				</Skill>
+				<Skill Level="3">
+					<Name>JavaScript</Name>
+				</Skill>
+				<Skill Level="3">
+					<Name>Python</Name>
+				</Skill>
+				<Skill Level="3">
+					<Name>TypeScript</Name>
+				</Skill>
+				<Skill Level="5">
+					<Name>XML</Name>
+				</Skill>
+				<Skill Level="5">
+					<Name>XSLT</Name>
+				</Skill>
+				<Skill Level="5">
+					<Name>HTML</Name>
+				</Skill>
+				<Skill Level="5">
+					<Name>CSS</Name>
+				</Skill>
+				<Skill Level="3">
+					<Name>Matlab</Name>
+				</Skill>
+				<Skill Level="3">
+					<Name>IEC 61131-3, Structured Text (ST)</Name>
+				</Skill>
+			</Category>
+			<Category>
+				<Name xml:lang="EN">Frameworks</Name>
+			</Category>
+			<Category>
+				<Name xml:lang="EN">Databases</Name>
+			</Category>
+			<Category>
+				<Name xml:lang="EN">Oganizational</Name>
+			</Category>
+			<Category>
+				<Name xml:lang="EN">Administration</Name>
+			</Category>
+			<Category>
+				<Name xml:lang="EN">Financial</Name>
+			</Category>
+			<Category>
+				<Name xml:lang="EN">Languages</Name>
+			</Category>
+			<Category>
+				<Name xml:lang="EN">Software</Name>
+			</Category>
+			<Category>
+				<Name xml:lang="EN">Misc. Technologies</Name>
+				<Skill Level="5">
+					<Name>Video conversion</Name>
+				</Skill>
+			</Category>
+		</Skills>
+		<Projects>
+			<Category>
+				<Project Revenue="100000">
+					<Name xml:lang="EN">Pepper</Name>
+					<Picture></Picture>
+					<Picture></Picture>
+					<Role></Role>
+					<Tasks>
+						<Task></Task>
+					</Tasks>
+				</Project>
+				<Project>
+					<Name xml:lang="EN">MediaBackend</Name>
+					<Technologies></Technologies>
+					<Role></Role>
+				</Project>
+				<Project>
+					<Name xml:lang="EN">Hexapod</Name>
+					<Role></Role>
+				</Project>
+			</Category>
+		</Projects>
+		<Traits>
+			MBTI
+		</Traits>
+		<Talents>
+
+		</Talents>
+		<Hobbies>
+			
+		</Hobbies>
+	</CurriculaVitae>
+</xsl:stylesheet>
+

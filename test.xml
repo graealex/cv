@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE CurriculaVitae [
+    <!ATTLIST xsl:stylesheet id ID #REQUIRED>
+]>
+<?xml-stylesheet type="text/xsl" href="#stylesheet"?>
+<CurriculaVitae xmlns="http://graef.cc/cv" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+    <xsl:stylesheet id="stylesheet" version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+        <xsl:template match="/">
+            <html>
+                <body>
+                    <h1>Curricula Vitae</h1>
+                    <xsl:apply-templates select="CurriculaVitae/PersonalData"/>
+                </body>
+            </html>
+        </xsl:template>
+        <xsl:template match="PersonalData">
+            <div>
+                <p>Name: <xsl:value-of select="Name"/></p>
+                <p>Email: <xsl:value-of select="Email"/></p>
+            </div>
+        </xsl:template>
+    </xsl:stylesheet>
+    <PersonalData>
+        <Name>John Doe</Name>
+        <Email>john.doe@example.com</Email>
+    </PersonalData>
+</CurriculaVitae>

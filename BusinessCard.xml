@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE CurriculaVitae [
+	<!ATTLIST xsl:stylesheet id ID #REQUIRED>
+]>
+<?xml-stylesheet type="text/xsl" href="#stylesheet"?>
+<BusinessCard xmlns:cv="http://graef.cc/bc" xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns:svg="http://www.w3.org/2000/svg">
+	<xsl:stylesheet id="stylesheet" version="1.0" exclude-result-prefixes="cv fo xsl svg">
+		<xsl:output method="xml"/>
+		<xsl:template match="/BusinessCard">
+			<html xmlns="http://www.w3.org/1999/xhtml">
+				<head>
+					<meta charset="utf-8" />
+					<title>Business Card</title>
+					<style>
+					body {
+						zoom: 118%;
+						zoom: 400%;
+					}
+					div.card {
+						width: 86mm;
+						height: 54mm;
+						border: 0.1px solid black;
+						border-radius: 3mm;
+						background-color: red;
+						margin-bottom: 3mm;
+						margin-left: auto;
+						margin-right: auto;
+						overflow: hidden;
+						position: relative;
+					}
+					@media print {
+						html {
+							margin: 0;
+							padding: 0;
+						}
+						body {
+							margin: 0;
+							padding: 0;
+						}
+						div.card {
+							border: none;
+							border-radius: 0;
+						}
+						
+					}
+					#smartcard_chip1 {
+						position: absolute;
+						top: 18mm;
+						left: 8.6mm;
+						width: 13mm;
+						height: 12mm;
+
+					}
+					#magnet_stripe {
+						position: relative;
+						top: 5.2mm;
+						left: 0mm;
+						width: 100%;
+						height: 12.4mm;
+						background-color: black;
+					}
+					#background_image {
+						position: absolute;
+						background-color: blue;
+						width: 30mm;
+						height: 100%;
+					}
+					@page {
+							
+							margin: 0;
+							size: 86mm 54mm;
+						}
+					</style>
+				</head>
+				<body>
+					<div class="card" id="front">
+					<div id="background_image"></div>
+						<xsl:copy-of select="/*/SVGs/*[@id='smartcard_chip1']" />
+						
+						
+						
+					</div>
+					<div class="card" id="back">
+						<div id="magnet_stripe"></div>
+					</div>
+				</body>
+			</html>
+		</xsl:template>
+
+		<xsl:template name="SVG">
+			<xsl:parameter name="width" />
+			<xsl:parameter name="height" />
+		</xsl:template>
+	</xsl:stylesheet>
+	<Fonts>
+	</Fonts>
+	<Images>
+		<Image id="profile"></Image>
+	</Images>
+	<SVGs>
+		<svg id="smartcard_chip1" width="366.5" height="306.5" version="1.1" viewBox="0 0 366.5 306.5" xmlns="http://www.w3.org/2000/svg">
+			<rect x="3.25" y="3.25" width="360" height="300" rx="20" ry="20" fill="#f8b334"/>
+			<g stroke="#31353f" stroke-width="6.5px">
+				<rect x="3.25" y="3.25" width="360" height="300" rx="20" ry="20" fill="none"/>
+				<line x1="123.25" x2="123.25" y1="3.25" y2="303.25"/>
+				<line x1="243.25" x2="243.25" y1="88.25" y2="303.25"/>
+				<line x1="3.25" x2="123.25" y1="218.25" y2="218.25"/>
+				<line x1="3.25" x2="123.25" y1="153.25" y2="153.25"/>
+				<line x1="3.25" x2="123.25" y1="88.25" y2="88.25"/>
+				<line x1="243.25" x2="363.25" y1="218.25" y2="218.25"/>
+				<line x1="243.25" x2="363.25" y1="153.25" y2="153.25"/>
+				<line x1="243.25" x2="363.25" y1="88.25" y2="88.25" stroke-linecap="round"/>
+			</g>
+		</svg>
+
+		<svg id="smartcard_chip2" width="449.88" height="376.87" version="1.1" viewBox="0 0 449.88 376.87" xmlns="http://www.w3.org/2000/svg">
+			<rect width="449.88" height="376.87" rx="44" fill="#fff"/>
+			<path fill="#f8b334" d="m43.68 376.87h104.1v-68.1h-147.78v27.02c0 22.65 19.59 41.08 43.68 41.08z"/>
+			<path fill="#f8b334" d="m302.14 376.87h104.06c24.08 0 43.68-18.43 43.68-41.08v-27.02h-147.74z"/>
+			<path fill="#f8b334" d="m406.2 0h-240.92v376.87h119.36v-300.02c0-4.83 3.92-8.75 8.75-8.75h156.49v-27.04c0-22.64-19.59-41.06-43.68-41.06z"/>
+			<path fill="#f8b334" d="M 147.78,0 H 43.68 C 19.6,0 0,18.42 0,41.06 V 68.1 h 147.78 z"/>
+			<rect fill="#f8b334" x="2.4414e-5" y="85.6" width="147.78" height="94.09"/>
+			<rect fill="#f8b334" x="302.14" y="85.6" width="147.74" height="94.09"/>
+			<rect fill="#f8b334" x="2.4414e-5" y="197.18" width="147.78" height="94.08"/>
+			<rect fill="#f8b334" x="302.14" y="197.18" width="147.74" height="94.08"/>
+		</svg>
+	</SVGs>
+</BusinessCard>
